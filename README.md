@@ -7,7 +7,7 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 - Currently working at AnorBank and **Cybersecurity (Web Security & Fintech Systems)**
 - Specializing in **React.js, Next.js, TypeScript**
 - Mentored **500+ students** in web development
