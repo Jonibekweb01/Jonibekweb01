@@ -8,12 +8,12 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently working at AnorBank and **Cybersecurity (Web Security & Fintech Systems)**
-- 🌱 Specializing in **React.js, Next.js, TypeScript**
-- 👨‍🏫 Mentored **500+ students** in web development
-- 🎯 Open to opportunities in **Dubai, UAE**
-- 🏆 **IELTS 6.0** | English B2
-- ⚡ Fun fact: I do **CTF challenges** in my free time
+- Currently working at AnorBank and **Cybersecurity (Web Security & Fintech Systems)**
+- Specializing in **React.js, Next.js, TypeScript**
+- Mentored **500+ students** in web development
+- Open to opportunities in **Dubai, UAE**
+- **IELTS 6.0** | English B2
+- Fun fact: I do **CTF challenges** in my free time
 
 ---
 
